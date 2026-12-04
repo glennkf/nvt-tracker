@@ -302,6 +302,16 @@
       "name": "Gergana Dobrinova",
       "active": true,
       "manualRoles": []
+    },
+    {
+      "name": "Jordan Phippen",
+      "active": true,
+      "manualRoles": []
+    },
+    {
+      "name": "Veronique Webber",
+      "active": true,
+      "manualRoles": []
     }
   ],
   "meetings": [
@@ -2987,6 +2997,70 @@
         {
           "role": "Table Topics Master",
           "member": "Maureen DeRoma"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "December 2, 2026",
+      "pdfModifiedTime": "2026-12-02T20:08:14.733Z",
+      "attending": [],
+      "notAttending": [],
+      "roles": [
+        {
+          "role": "Thought of the day",
+          "member": "Pavan Kumar Tatikonda"
+        },
+        {
+          "role": "Toastmaster",
+          "member": "Maureen DeRoma"
+        },
+        {
+          "role": "Joke of the day",
+          "member": "MaryAnne Grayken"
+        },
+        {
+          "role": "Grammarian",
+          "member": "Jordan Phippen"
+        },
+        {
+          "role": "Timer",
+          "member": "Veronique Webber"
+        },
+        {
+          "role": "Speaker",
+          "member": "Sandra Gutierrez"
+        },
+        {
+          "role": "Speaker",
+          "member": "Angela Nuss",
+          "projectTitle": "NVT DTM Co-Hort",
+          "pathLevel": "PATHWAYS - Leadership Development: (L3) Planning and Implementing"
+        },
+        {
+          "role": "Speaker",
+          "member": "Michele Chamberlain",
+          "projectTitle": "Travel & Tourism Chair D31 Conference - DTM Project (Speech 1 of 2)"
+        },
+        {
+          "role": "General Evaluator",
+          "member": "Daniel J. Wallace"
+        },
+        {
+          "role": "Evaluator",
+          "member": "Mary Ahlfeld"
+        },
+        {
+          "role": "Evaluator",
+          "member": "Jennifer McGhee"
+        },
+        {
+          "role": "Evaluator",
+          "member": "Glenn Fernandes"
+        },
+        {
+          "role": "Table Topics Master",
+          "member": "Margaret O'Connor"
         }
       ]
     }

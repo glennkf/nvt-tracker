@@ -3003,7 +3003,7 @@
     {
       "date": "2026-12-02",
       "title": "December 2, 2026",
-      "pdfModifiedTime": "2026-12-02T20:08:14.733Z",
+      "pdfModifiedTime": "2026-12-04T03:40:54.907Z",
       "attending": [],
       "notAttending": [],
       "roles": [
@@ -3034,13 +3034,13 @@
         {
           "role": "Speaker",
           "member": "Angela Nuss",
-          "projectTitle": "NVT DTM Co-Hort",
+          "projectTitle": "NVT DTM Co-Hort DTM, MS5, VC4, LD2",
           "pathLevel": "PATHWAYS - Leadership Development: (L3) Planning and Implementing"
         },
         {
           "role": "Speaker",
           "member": "Michele Chamberlain",
-          "projectTitle": "Travel & Tourism Chair D31 Conference - DTM Project (Speech 1 of 2)"
+          "projectTitle": "Travel & Tourism Chair D31 Conference - DTM Project (Speech 1 of 2) VC5, SR5"
         },
         {
           "role": "General Evaluator",
@@ -3061,6 +3061,38 @@
         {
           "role": "Table Topics Master",
           "member": "Margaret O'Connor"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Amanda Stanton"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Glenn A. Pardo"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Lisa M. Axios"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Daniel J. Wallace"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Jennifer McGhee"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Angela Nuss"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Mary Ahlfeld"
+        },
+        {
+          "role": "Table Topics Speaker",
+          "member": "Jordan Phippen"
         }
       ]
     }
